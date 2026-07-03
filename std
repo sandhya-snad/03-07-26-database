@@ -1,0 +1,52 @@
+CREATE TABLE student (
+    student_id SERIAL PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50),
+    gender CHAR(1),
+    age INT,
+    department VARCHAR(50),
+    email VARCHAR(100) UNIQUE,
+    phone VARCHAR(15),
+    city VARCHAR(50),
+    marks DECIMAL(5,2)
+);
+
+INSERT INTO student
+(first_name, last_name, gender, age, department, email, phone, city, marks)
+VALUES
+('Rahul','Sharma','M',21,'CSE','rahul@gmail.com','9876543210','Hyderabad',88.5),
+
+('Priya','Reddy','F',20,'ECE','priya@gmail.com','9876543211','Vijayawada',91.0),
+
+('Arjun','Kumar','M',22,'IT','arjun@gmail.com','9876543212','Chennai',79.5),
+
+('Sneha','Patel','F',21,'CSE','sneha@gmail.com','9876543213','Mumbai',95.2),
+
+('Amit','Singh','M',23,'EEE','amit@gmail.com','9876543214','Bengaluru',82.3);
+
+
+SELECT column_name
+FROM information_schema.columns
+WHERE table_name='student';
+
+DROP TABLE IF EXISTS student;
+
+CREATE TABLE student (
+    student_id SERIAL PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50),
+    gender CHAR(1),
+    age INT,
+    department VARCHAR(50),
+    email VARCHAR(100) UNIQUE,
+    phone VARCHAR(15),
+    city VARCHAR(50),
+    marks DECIMAL(5,2)
+);
+
+SELECT column_name
+FROM information_schema.columns
+WHERE table_name = 'student';
+
+
+SELECT * FROM student;
